@@ -1,0 +1,32 @@
+name: ScheduledCall
+options:
+  bundleIdPrefix: io.github.shganesh
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  ScheduledCall:
+    type: application
+    platform: iOS
+    sources: [App/Sources]
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Call
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen: {}
+        UIBackgroundModes: [audio, voip]
+        NSMicrophoneUsageDescription: The call uses the microphone.
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIApplicationSupportsIndirectInputEvents: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.shganesh.scheduledcall
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGN_IDENTITY: ""
+    scheme: {}
